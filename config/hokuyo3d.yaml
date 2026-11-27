@@ -1,0 +1,12 @@
+# Hokuyo YVT-X002 — parámetros del nodo (driver hokuyo3d, protocolo VSSP 1.1 por TCP).
+/**:
+  ros__parameters:
+    ip: "192.168.0.10"       # IP de fábrica; cambiarla está pendiente (ver README)
+    port: 10940
+    frame_id: lidar_3d_hokuyo_yvt_x002_link
+    output_cycle: field      # field (20 Hz medidos) | frame | line
+    horizontal_interlace: 4
+    vertical_interlace: 1    # con 1 no se envía SET:_itv (este sensor lo rechaza)
+    range_min: 0.0           # m; los puntos más cercanos se descartan
+    auto_reset: keep         # keep | "true" | "false"
+    allow_jump_back: false

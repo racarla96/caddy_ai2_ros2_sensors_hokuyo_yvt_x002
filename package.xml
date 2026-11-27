@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>caddy_ai2_ros2_sensors_hokuyo_yvt_x002</name>
+  <version>0.1.0</version>
+  <description>LiDAR 3D Hokuyo YVT-X002 del Caddy AI2: configuración, lanzador, URDF y driver (fork de at-wat/hokuyo3d portado a ROS 2)</description>
+  <maintainer email="rafapenya96@gmail.com">Rafael Carbonell Lázaro</maintainer>
+  <license>CC-BY-4.0</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <!-- dependencias del driver vendorizado (se compila con ExternalProject) -->
+  <depend>rclcpp</depend>
+  <depend>sensor_msgs</depend>
+  <depend>libboost-dev</depend>
+  <depend>libboost-system-dev</depend>
+  <depend>libboost-chrono-dev</depend>
+  <depend>libboost-serialization-dev</depend>
+
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>rviz2</exec_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

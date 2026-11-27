@@ -1,0 +1,6 @@
+# Hokuyo YVT-X002 — parámetros de integración. La pose de montaje va en
+# caddy_ai2_ros2_description/bringup/config/robot_params.yaml (pendiente de decidir si se monta).
+real:
+  topic: hokuyo_yvt_x002/points
+  frame_id: lidar_3d_hokuyo_yvt_x002_link
+  rate_hz: 20

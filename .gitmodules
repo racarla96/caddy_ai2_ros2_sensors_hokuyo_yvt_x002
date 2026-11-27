@@ -1,0 +1,4 @@
+[submodule "third_party/hokuyo3d"]
+	path = third_party/hokuyo3d
+	url = https://github.com/racarla96/hokuyo3d.git
+	branch = ros2-jazzy

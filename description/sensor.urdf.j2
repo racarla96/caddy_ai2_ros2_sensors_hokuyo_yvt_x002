@@ -1,0 +1,24 @@
+{#-
+  Fragmento URDF del Hokuyo YVT-X002: enlace + unión fija a base_link.
+  Solo hardware real (no hay modelo en simulación).
+
+  Variables obligatorias:
+    prefix, sensor_name, frame_id, x, y, z, roll, pitch, yaw  (pose respecto a base_link)
+  El visual es un volumen de referencia, sin medidas verificadas del sensor.
+#}
+  <link name="{{ prefix }}{{ frame_id }}">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="0.5"/>
+      <inertia ixx="5e-4" ixy="0" ixz="0" iyy="5e-4" iyz="0" izz="5e-4"/>
+    </inertial>
+    <visual>
+      <geometry><box size="0.08 0.08 0.08"/></geometry>
+    </visual>
+  </link>
+
+  <joint name="{{ prefix }}{{ sensor_name }}_joint" type="fixed">
+    <parent link="{{ prefix }}base_link"/>
+    <child link="{{ prefix }}{{ frame_id }}"/>
+    <origin xyz="{{ x }} {{ y }} {{ z }}" rpy="{{ roll }} {{ pitch }} {{ yaw }}"/>
+  </joint>
